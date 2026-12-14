@@ -1,0 +1,17 @@
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\bin\Debug\net10.0\AknaSemlegesites.exe
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\bin\Debug\net10.0\AknaSemlegesites.deps.json
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\bin\Debug\net10.0\AknaSemlegesites.runtimeconfig.json
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\bin\Debug\net10.0\AknaSemlegesites.runtimeconfig.dev.json
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\bin\Debug\net10.0\AknaSemlegesites.dll
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\bin\Debug\net10.0\AknaSemlegesites.pdb
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\obj\Debug\net10.0\AknaSemlegesites.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\obj\Debug\net10.0\AknaSemlegesites.AssemblyInfoInputs.cache
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\obj\Debug\net10.0\AknaSemlegesites.AssemblyInfo.cs
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\obj\Debug\net10.0\AknaSemlegesites.csproj.CoreCompileInputs.cache
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\obj\Debug\net10.0\AknaSemlegesites.sourcelink.json
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\obj\Debug\net10.0\AknaSemlegesites.dll
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\obj\Debug\net10.0\refint\AknaSemlegesites.dll
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\obj\Debug\net10.0\AknaSemlegesites.pdb
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\obj\Debug\net10.0\AknaSemlegesites.genruntimeconfig.cache
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\obj\Debug\net10.0\ref\AknaSemlegesites.dll
+C:\Users\serdm\Documents\GitHub\AknaSemlegesites\AknaSemlegesites\obj\Debug\net10.0\AknaSeml.6C469DB6.Up2Date
