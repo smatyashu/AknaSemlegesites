@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AknaSemlegesites")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1fb54fec599979a70d70fa4d21ef81af21c2a2a6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3aa5c0be9eea3698b7c7a9bde50309659dd72eed")]
 [assembly: System.Reflection.AssemblyProductAttribute("AknaSemlegesites")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AknaSemlegesites")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

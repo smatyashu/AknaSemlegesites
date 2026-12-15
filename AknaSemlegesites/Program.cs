@@ -79,22 +79,32 @@ namespace AknaSemlegesites
             int talalatok = 0;
             int maradt = aknaSzam;
             string uzenet = "";
+            string muszer = "";
             bool kilep = false;
 
             while (true)
             {
                 Console.Clear();
+                Console.WriteLine("==========================================");
+                Console.WriteLine("            AKNA SEMLEGESÍTÉS             ");
+                Console.WriteLine("==========================================");
                 double hatekonysag = 0;
                 if (lovesek > 0)
                 {
                     hatekonysag = 100.0 * talalatok / lovesek;
                 }
 
-                Console.WriteLine("==========================================");
                 Console.WriteLine($"Lövések: {lovesek} | Megmaradt aknák: {maradt} | Hatékonyság: {hatekonysag:0.##}%");
                 Console.WriteLine("Parancsok: map (térkép), exit (kilépés)");
-                Console.WriteLine("==========================================");
+                Console.WriteLine("------------------------------------------");
+
                 if (uzenet != "") Console.WriteLine(uzenet);
+                if (muszer != "")
+                {
+                    Console.WriteLine("Keresőműszer:");
+                    Console.Write(muszer);
+                }
+                Console.WriteLine("------------------------------------------");
 
                 if (maradt == 0)
                 {
@@ -118,10 +128,18 @@ namespace AknaSemlegesites
                         PalyaKiir(palya, sorok, oszlopok);
                         Console.Clear();
                         Console.WriteLine("==========================================");
+                        Console.WriteLine("            AKNA SEMLEGESÍTÉS             ");
+                        Console.WriteLine("==========================================");
                         Console.WriteLine($"Lövések: {lovesek} | Megmaradt aknák: {maradt} | Hatékonyság: {hatekonysag:0.##}%");
                         Console.WriteLine("Parancsok: map (térkép), exit (kilépés)");
-                        Console.WriteLine("==========================================");
+                        Console.WriteLine("------------------------------------------");
                         if (uzenet != "") Console.WriteLine(uzenet);
+                        if (muszer != "")
+                        {
+                            Console.WriteLine("Keresőműszer:");
+                            Console.Write(muszer);
+                        }
+                        Console.WriteLine("------------------------------------------");
                         continue;
                     }
                     if (!int.TryParse(be, out int szam))
@@ -129,7 +147,7 @@ namespace AknaSemlegesites
                         Console.WriteLine("Hibás érték!");
                         continue;
                     }
-                  
+
                     if (szam >= 1 && szam <= oszlopok)
                     {
                         celOszlop = szam;
@@ -155,10 +173,18 @@ namespace AknaSemlegesites
                         PalyaKiir(palya, sorok, oszlopok);
                         Console.Clear();
                         Console.WriteLine("==========================================");
+                        Console.WriteLine("            AKNA SEMLEGESÍTÉS             ");
+                        Console.WriteLine("==========================================");
                         Console.WriteLine($"Lövések: {lovesek} | Megmaradt aknák: {maradt} | Hatékonyság: {hatekonysag:0.##}%");
                         Console.WriteLine("Parancsok: map (térkép), exit (kilépés)");
-                        Console.WriteLine("==========================================");
+                        Console.WriteLine("------------------------------------------");
                         if (uzenet != "") Console.WriteLine(uzenet);
+                        if (muszer != "")
+                        {
+                            Console.WriteLine("Keresőműszer:");
+                            Console.Write(muszer);
+                        }
+                        Console.WriteLine("------------------------------------------");
                         continue;
                     }
                     if (!int.TryParse(be, out int szam))
@@ -178,6 +204,7 @@ namespace AknaSemlegesites
                 lovesek++;
                 int x = celOszlop - 1;
                 int y = celSor - 1;
+                muszer = "";
 
                 if (palya[y, x] == 1)
                 {
@@ -194,6 +221,19 @@ namespace AknaSemlegesites
                 {
                     if (palya[y, x] == 0) palya[y, x] = 3;
                     uzenet = $"[MELLÉ] ({celOszlop}; {celSor}) - Üres mező.";
+
+                    string jelzesek = "";
+                    if (y - 1 >= 0 && palya[y - 1, x] == 1) jelzesek += "  - Akna északra\n";
+                    if (y + 1 < sorok && palya[y + 1, x] == 1) jelzesek += "  - Akna délre\n";
+                    if (x + 1 < oszlopok && palya[y, x + 1] == 1) jelzesek += "  - Akna keletre\n";
+                    if (x - 1 >= 0 && palya[y, x - 1] == 1) jelzesek += "  - Akna nyugatra\n";
+                    if (y - 1 >= 0 && x + 1 < oszlopok && palya[y - 1, x + 1] == 1) jelzesek += "  - Akna északkeletre\n";
+                    if (y - 1 >= 0 && x - 1 >= 0 && palya[y - 1, x - 1] == 1) jelzesek += "  - Akna északnyugatra\n";
+                    if (y + 1 < sorok && x + 1 < oszlopok && palya[y + 1, x + 1] == 1) jelzesek += "  - Akna délkeletre\n";
+                    if (y + 1 < sorok && x - 1 >= 0 && palya[y + 1, x - 1] == 1) jelzesek += "  - Akna délnyugatra\n";
+
+                    if (jelzesek == "") muszer = "  - A vizsgált mezőkön nincs akna\n";
+                    else muszer = jelzesek;
                 }
             }
         }
